@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Presentation Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>AI Presentation Generator</h1>
+        <form id="presentationForm">
+            <label>Topic:</label>
+            <input type="text" id="topic" required placeholder="Enter your topic">
+
+            <label>Number of Slides:</label>
+            <input type="number" id="slides" required min="1" placeholder="e.g., 10">
+
+            <label>Number of Group Members (optional):</label>
+            <input type="number" id="members" min="1" placeholder="Leave blank if individual">
+
+            <button type="submit">Generate Presentation</button>
+        </form>
+
+        <div id="result">
+            <h2>Generated Slides</h2>
+            <div id="slidesContainer"></div>
+            <button id="downloadScript" style="display:none;">Download Script</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
